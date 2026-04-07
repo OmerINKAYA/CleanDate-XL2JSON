@@ -10,5 +10,5 @@ Converts Excel files to JSON while validating and normalizing date formats.
 #### Running the script
 ```bash
 pip install pandas openpyxl
-python excel-to-json-date-fix.py
+python xl2json-clean-date.py
 ```
